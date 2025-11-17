@@ -1,0 +1,18 @@
+Timestamp: 2025-11-17T13:36:25Z
+Dataset size: 20640 rows x 10 columns
+Model: RandomForestRegressor
+CV RMSE (mean ± std): 50054.60014216865 ± 910.0947041222447
+Holdout RMSE: 48676.3926529667
+Holdout MAE: 32077.271574878727
+Holdout R2: 0.8174988367565605
+Top 10 Features:
+  1. median_income = 0.741998
+  2. population_per_household = 0.269193
+  3. latitude = 0.223076
+  4. ocean_proximity = 0.218085
+  5. longitude = 0.193939
+  6. housing_median_age = 0.098996
+  7. bedrooms_per_room = 0.043670
+  8. rooms_per_household = 0.036986
+  9. total_bedrooms = 0.011409
+  10. total_rooms = 0.009782

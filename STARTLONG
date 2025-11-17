@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$ROOT"
+
+if [ ! -x ".venv/bin/python" ]; then
+  echo "❌ Virtualenv missing. Run ./bootstrap.sh first."
+  exit 1
+fi
+
+source ".venv/bin/activate"
+
+echo "▶ Clearing previous artifacts..."
+rm -rf artifacts
+mkdir -p artifacts
+
+echo "▶ Starting full retrain (this can take a while)..."
+FAST=0 python main.py --full "$@"
